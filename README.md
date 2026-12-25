@@ -109,7 +109,7 @@ rules:       scope first · proof over noise · report like it matters
   <a href="https://www.instagram.com/m.n.cy"><img src="https://img.shields.io/badge/Instagram-0b0b0e?style=for-the-badge&logo=instagram&logoColor=ff1f4b"/></a>
   <a href="https://www.tiktok.com/@maestro_nero"><img src="https://img.shields.io/badge/TikTok-0b0b0e?style=for-the-badge&logo=tiktok&logoColor=ff1f4b"/></a>
   <a href="https://www.facebook.com/mncybersec/"><img src="https://img.shields.io/badge/Facebook-0b0b0e?style=for-the-badge&logo=facebook&logoColor=ff1f4b"/></a>
-  <a href="https://www.mn-cy.org"><img src="https://img.shields.io/badge/Website-0b0b0e?style=for-the-badge&logo=googlechrome&logoColor=ff1f4b"/></a>
+  <a href="https://www.mn-cy.com"><img src="https://img.shields.io/badge/Website-0b0b0e?style=for-the-badge&logo=googlechrome&logoColor=ff1f4b"/></a>
 </p>
 
 <details>
