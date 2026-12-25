@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mn-cy.org"><img src="https://img.shields.io/badge/mn--cy.org-0b0b0e?style=flat-square&logo=googlechrome&logoColor=ff1f4b"/></a>
+  <a href="https://www.mn-cy.com"><img src="https://img.shields.io/badge/mn--cy.org-0b0b0e?style=flat-square&logo=googlechrome&logoColor=ff1f4b"/></a>
   <img src="https://komarev.com/ghpvc/?username=MaestroNero&label=PROFILE%20HITS&color=ff1f4b&style=flat-square"/>
   <img src="https://img.shields.io/badge/status-hunting-ff1f4b?style=flat-square"/>
   <img src="https://img.shields.io/badge/OSCP-in%20progress-ffb020?style=flat-square&logo=offsec&logoColor=white"/>
